@@ -1,0 +1,321 @@
+/* General styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: #FCEEF2;
+    color: #59434D;
+    padding: 40px 20px;
+}
+
+/* Main container */
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: #FFF9F7;
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(180, 110, 135, 0.12);
+    border: 1px solid #F5DCE5;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #B76E87;
+    margin-bottom: 12px;
+    font-size: 30px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #A88B96;
+    margin-bottom: 22px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* Top navigation bar */
+.top-nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 26px;
+    flex-wrap: wrap;
+}
+
+.nav-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background: #F6DCE5;
+    color: #7E4B5E;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    border: 1px solid #E5BCCA;
+    transition: 0.25s;
+}
+
+.nav-btn:hover,
+.nav-btn.active-nav {
+    background: #C97A95;
+    color: #FFFFFF;
+    border-color: #C97A95;
+}
+
+/* Form labels */
+label {
+    display: block;
+    font-weight: bold;
+    color: #946274;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* Input fields */
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #EACBD6;
+    border-radius: 10px;
+    background: #FFFCFC;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    color: #59434D;
+}
+
+input[readonly] {
+    background: #F5EBEF;
+    color: #8A6E79;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #D98CA5;
+    box-shadow: 0 0 5px rgba(217, 140, 165, 0.25);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Submit button */
+button, .back-button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 28px;
+    background: #D98CA5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover, .back-button:hover {
+    background: #B76E87;
+}
+
+/* Profile page */
+.profile-container {
+    max-width: 650px;
+}
+
+.profile-card {
+    background: #FFF3F6;
+    border: 1px solid #F1D4DE;
+    border-radius: 18px;
+    padding: 28px;
+}
+
+.profile-icon {
+    text-align: center;
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.profile-card h2 {
+    text-align: center;
+    color: #B76E87;
+    font-size: 25px;
+}
+
+.programme {
+    text-align: center;
+    color: #A88B96;
+    margin: 10px 0 25px;
+    font-family: Arial, sans-serif;
+}
+
+.detail {
+    padding: 16px 0;
+    border-top: 1px solid #EEDCE3;
+}
+
+.detail span {
+    font-weight: bold;
+    color: #B76E87;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+}
+
+.detail p {
+    margin-top: 8px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    font-family: Arial, sans-serif;
+}
+
+.introduction {
+    white-space: pre-wrap;
+}
+
+/* Directory / All Profiles page (viewProfiles.jsp) */
+.wide-container {
+    max-width: 1020px;
+}
+
+.search-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 22px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.search-bar input[type="text"] {
+    flex: 1;
+    min-width: 220px;
+}
+
+.search-bar button,
+.search-bar .back-button {
+    width: auto;
+    margin-top: 0;
+    padding: 13px 20px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    background: #FFF3F6;
+    border: 1px solid #F1D4DE;
+    border-radius: 14px;
+}
+
+.profile-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.profile-table th,
+.profile-table td {
+    padding: 13px 14px;
+    text-align: left;
+    border-bottom: 1px solid #EEDCE3;
+    vertical-align: middle;
+}
+
+.profile-table th {
+    background: #F6D8E2;
+    color: #946274;
+    font-weight: bold;
+}
+
+.profile-table tr:last-child td {
+    border-bottom: none;
+}
+
+.profile-table tr:hover {
+    background: #FFF9FB;
+}
+
+/* Square-ish Edit & Delete buttons */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.btn-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 58px;
+    padding: 7px 11px;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-edit {
+    background: #FFF4E5;
+    color: #9C5A16;
+    border: 1.5px solid #E3A869;
+}
+
+.btn-edit:hover {
+    background: #D9822B;
+    color: #FFFFFF;
+    border-color: #D9822B;
+}
+
+.btn-delete {
+    background: #FDECEC;
+    color: #A8283A;
+    border: 1.5px solid #E58E9B;
+}
+
+.btn-delete:hover {
+    background: #C9384D;
+    color: #FFFFFF;
+    border-color: #C9384D;
+}
+
+/* Green-bordered success alert */
+.alert-success {
+    background: #EAF8EE;
+    color: #1E6B3A;
+    border: 2px solid #2E9E5B;
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    .container {
+        padding: 25px;
+    }
+
+    .search-bar button,
+    .search-bar .back-button {
+        width: 100%;
+    }
+}
