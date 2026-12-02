@@ -49,7 +49,7 @@ Profile Saved:
 
 View All Profiles:
 
-![View Profiles](screenshots/viewAllProfile.png)
+![View Profiles](screenshots/viewProfile.png)
 
 Search Profile:
 
