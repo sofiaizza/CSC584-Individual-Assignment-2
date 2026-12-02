@@ -41,24 +41,24 @@ Built as a continuation of CSC584 Individual Assignment 1, this project expands 
 ## Screenshoots
 Add Profile Form:
 
-![Add Profile](screenshots/addProfile.jpeg)
+![Add Profile](screenshots/addProfile.png)
 
 Profile Saved:
 
-![Profile Saved](screenshots/profileConfirmation.jpeg)
+![Profile Saved](screenshots/profileConfirmation.png)
 
 View All Profiles:
 
-![View Profiles](screenshots/viewAllProfile.jpeg)
+![View Profiles](screenshots/viewAllProfile.png)
 
 Search Profile:
 
-![Search](screenshots/search.jpeg)
+![Search](screenshots/search.png)
 
 Edit Profile:
 
-![Edit](screenshots/edit.jpeg)
+![Edit](screenshots/edit.png)
 
 Delete Profile:
 
-![Delete](screenshots/delete.jpeg)
+![Delete](screenshots/delete.png)
