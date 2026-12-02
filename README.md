@@ -51,13 +51,13 @@ View All Profiles:
 
 ![View Profiles](screenshots/viewProfiles.png)
 
-Search Profile:
-
-![Search](screenshots/search.png)
-
 Edit Profile:
 
 ![Edit](screenshots/edit.png)
+
+Search Profile:
+
+![Search](screenshots/search.png)
 
 Delete Profile:
 
