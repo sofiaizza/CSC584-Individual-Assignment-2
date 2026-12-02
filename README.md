@@ -41,7 +41,7 @@ Built as a continuation of CSC584 Individual Assignment 1, this project expands 
 ## Screenshoots
 Add Profile Form:
 
-![Add Profile](screenshots/addProfile.png)
+![Add Profile](screenshots/addprofile.png)
 
 Profile Saved:
 
